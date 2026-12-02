@@ -33,16 +33,22 @@ tags:
 <template #left>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/restore/2-1-1288x725.png" class="w-full" alt="东校区" />
-  <p class="mt-4 text-center text-gray">东校区</p>
+
+![东校区](/image/project/restore/2-1-1288x725.png){.w-full}
+
+<ImageText align="center">东校区</ImageText>
+
 </div>
 
 </template>
 <template #right>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/restore/3-000-1-1288x584.png" class="w-full" alt="西校区" />
-  <p class="mt-4 text-center text-gray">西校区</p>
+
+![西校区](/image/project/restore/3-000-1-1288x584.png){.w-full}
+
+<ImageText align="center">西校区</ImageText>
+
 </div>
 
 </template>
@@ -97,9 +103,12 @@ tags:
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14">
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/project/restore/video1.jpg" class="w-full" alt="宣传视频" />
-    <p class="mt-4 text-center text-gray">《像素燕大》宣传视频</p>
-  </div>
+
+![宣传视频](/image/project/restore/video1.jpg){.w-full}
+
+<ImageText align="center">《像素燕大》宣传视频</ImageText>
+
+</div>
 </div>
 
 <TextCard title="全导览图" :action-button="{text: '打开地图', link: '/map/'}" image="/image/gf.png">

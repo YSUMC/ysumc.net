@@ -33,16 +33,22 @@ subtitle: "每逢佳节便会到来的欢庆。"
 <template #left>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/festival/9-1920x1080.png" class="w-full" alt="新春联谊会现场" />
-  <p class="mt-4 text-center text-gray">2023新春联谊会</p>
+
+![新春联谊会现场](/image/project/festival/9-1920x1080.png){.w-full}
+
+<ImageText align="center">2023新春联谊会</ImageText>
+
 </div>
 
 </template>
 <template #right>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/festival/video1-1.jpg" class="w-full" alt="参与人员全家福" />
-  <p class="mt-4 text-center text-gray">参与人员全家福</p>
+
+![参与人员全家福](/image/project/festival/video1-1.jpg){.w-full}
+
+<ImageText align="center">参与人员全家福</ImageText>
+
 </div>
 
 </template>

@@ -31,8 +31,10 @@ subtitle: "固体方块数达12亿，从整体到每个细节均无可挑剔。"
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14">
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/project/big-project.png" class="w-full" alt="一个大工程" />
-  </div>
+
+![一个大工程](/image/project/big-project.png){.w-full}
+
+</div>
 </div>
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">

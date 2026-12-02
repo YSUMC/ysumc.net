@@ -66,13 +66,15 @@ title: "视觉识别标准"
 <TwoColumn>
 <template #left>
 
-<img src="/image/document/vis/08d97ve8ka09rt3w5xf-1119x630.png" class="w-full shadow-lg" alt="视频使用样例" />
+![视频使用样例](/image/document/vis/08d97ve8ka09rt3w5xf-1119x630.png){.w-full.shadow-lg}
+
 <ImageText align="center">扁平化社徽在视频上的使用样例（《像素燕大》宣传视频）</ImageText>
 
 </template>
 <template #right>
 
-<img src="/image/document/vis/ihzhqgyinq827dtj7w3-1387x780.png" class="w-full shadow-lg" alt="宣传图使用样例" />
+![宣传图使用样例](/image/document/vis/ihzhqgyinq827dtj7w3-1387x780.png){.w-full.shadow-lg}
+
 <ImageText align="center">扁平化社徽在宣传图片上的使用样例（新春联谊会宣传图）</ImageText>
 
 </template>
@@ -112,21 +114,33 @@ title: "视觉识别标准"
 
 <div class="max-w-7xl mx-6 xl:mx-auto my-14 grid grid-cols-1 md:grid-cols-2 gap-8">
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/document/vis/0-1139x641.png" class="w-full" alt="官网概念设计" />
-    <p class="mt-4 text-center text-gray">燕山大学MC社官网概念设计方案</p>
-  </div>
+
+![官网概念设计](/image/document/vis/0-1139x641.png){.w-full}
+
+<ImageText align="center">燕山大学MC社官网概念设计方案</ImageText>
+
+</div>
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/document/vis/mc-1139x641.jpeg" class="w-full" alt="招新海报" />
-    <p class="mt-4 text-center text-gray">燕山大学MC社第一次招新海报</p>
-  </div>
+
+![招新海报](/image/document/vis/mc-1139x641.jpeg){.w-full}
+
+<ImageText align="center">燕山大学MC社第一次招新海报</ImageText>
+
+</div>
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/document/vis/p2obbiyepoj6xs-b4u-1176x662.png" class="w-full" alt="幻灯片版式" />
-    <p class="mt-4 text-center text-gray">燕山大学MC社幻灯片版式（题目）</p>
-  </div>
+
+![幻灯片版式](/image/document/vis/p2obbiyepoj6xs-b4u-1176x662.png){.w-full}
+
+<ImageText align="center">燕山大学MC社幻灯片版式（题目）</ImageText>
+
+</div>
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/document/vis/1-1741x979.png" class="w-full" alt="视频结尾设计" />
-    <p class="mt-4 text-center text-gray">燕山大学MC社视频结尾设计</p>
-  </div>
+
+![视频结尾设计](/image/document/vis/1-1741x979.png){.w-full}
+
+<ImageText align="center">燕山大学MC社视频结尾设计</ImageText>
+
+</div>
 </div>
 
 <div class="center-block">
@@ -147,16 +161,24 @@ title: "视觉识别标准"
 
 </div>
 
-<div class="max-w-7xl mx-6 xl:mx-auto my-14 grid grid-cols-1 md:grid-cols-2 gap-8">
-  <div class="not-prose bg-white shadow-lg p-10 text-center">
-    <img src="/image/document/vis/mua-1-816x816.png" class="mx-auto h-40" alt="MUA 徽标" />
-    <p class="mt-6 text-gray">MUA 徽标</p>
-  </div>
-  <div class="not-prose bg-white shadow-lg p-10 text-center">
-    <img src="/image/document/vis/mua-qtm-816x816.png" class="mx-auto h-40" alt="描边徽标" />
-    <p class="mt-6 text-gray">特殊情况下的描边徽标</p>
-  </div>
+<TwoColumn>
+<template #left>
+
+<div class="not-prose bg-white shadow-lg p-10 text-center">
+  <img src="/image/document/vis/mua-1-816x816.png" class="mx-auto h-40" alt="MUA 徽标" />
+  <ImageText align="center">MUA 徽标</ImageText>
 </div>
+
+</template>
+<template #right>
+
+<div class="not-prose bg-white shadow-lg p-10 text-center">
+  <img src="/image/document/vis/mua-qtm-816x816.png" class="mx-auto h-40" alt="描边徽标" />
+  <ImageText align="center">特殊情况下的描边徽标</ImageText>
+</div>
+
+</template>
+</TwoColumn>
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 

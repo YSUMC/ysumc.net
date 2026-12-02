@@ -68,7 +68,7 @@ useSeoMeta({
       text="这里包含着你可能需要的Minecraft操作教程和有关本社团的文书资料。"
     />
     <div class="page-container my-14 grid gap-8 md:grid-cols-2">
-      <NuxtLink
+      <AutoLink
         v-for="item in documents"
         :key="item.title"
         :to="item.to"
@@ -77,11 +77,11 @@ useSeoMeta({
         <Icon :name="item.icon" class="size-18 text-gray4" />
         <h3 class="mt-8 font-ysumc text-2xl">{{ item.title }}</h3>
         <p class="mt-4 text-lg/relaxed">{{ item.text }}</p>
-      </NuxtLink>
+      </AutoLink>
     </div>
     <CenterText title="资讯发布" />
     <div class="page-container mb-14 grid gap-8 md:grid-cols-2">
-      <NuxtLink
+      <AutoLink
         v-for="item in media"
         :key="item.title"
         :to="item.to"
@@ -90,7 +90,7 @@ useSeoMeta({
         <Icon :name="item.icon" class="size-15 text-gray4" />
         <h3 class="mt-8 font-ysumc text-2xl">{{ item.title }}</h3>
         <p class="mt-4 text-lg/relaxed">{{ item.text }}</p>
-      </NuxtLink>
+      </AutoLink>
     </div>
   </div>
 </template>

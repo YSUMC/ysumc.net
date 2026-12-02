@@ -47,12 +47,10 @@ const items = [
         </p>
       </div>
       <div class="mr-auto mt-6 flex gap-4 md:ml-auto md:mr-0 md:mt-0">
-        <a
+        <AutoLink
           v-for="item in items"
           :key="item.name"
-          :href="item.to"
-          target="_blank"
-          rel="noopener"
+          :to="item.to"
           class="flex h-14 w-14 items-center justify-center rounded-full border-2"
           :class="props.dark ? 'border-white' : 'border-pink'"
         >
@@ -61,7 +59,7 @@ const items = [
             class="size-8"
             :class="props.dark ? 'text-white' : 'text-pink'"
           />
-        </a>
+        </AutoLink>
       </div>
     </div>
   </div>

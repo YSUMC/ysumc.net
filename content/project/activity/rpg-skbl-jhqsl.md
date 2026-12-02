@@ -27,17 +27,25 @@ subtitle: "在逆境中重燃希望。"
 
 <div class="max-w-7xl mx-6 xl:mx-auto my-14 grid grid-cols-1 md:grid-cols-2 gap-8">
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/project/rpg/2023-01-23-21.19.41-1-1256x672.png" class="w-full" alt="游戏内场景" />
-  </div>
+
+![游戏内场景](/image/project/rpg/2023-01-23-21.19.41-1-1256x672.png){.w-full}
+
+</div>
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/project/rpg/2023-01-25-12.13.53-1-1256x648.png" class="w-full" alt="游戏内场景" />
-  </div>
+
+![游戏内场景](/image/project/rpg/2023-01-25-12.13.53-1-1256x648.png){.w-full}
+
+</div>
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/project/rpg/2023-01-31-18.15.41-1256x707.png" class="w-full" alt="游戏内场景" />
-  </div>
+
+![游戏内场景](/image/project/rpg/2023-01-31-18.15.41-1256x707.png){.w-full}
+
+</div>
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/project/rpg/2023-01-31-18.27.58-1256x648.png" class="w-full" alt="游戏内场景" />
-  </div>
+
+![游戏内场景](/image/project/rpg/2023-01-31-18.27.58-1256x648.png){.w-full}
+
+</div>
 </div>
 
 <TwoColumn>

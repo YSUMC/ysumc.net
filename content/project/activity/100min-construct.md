@@ -37,13 +37,19 @@ subtitle: "能力与智谋的较量。"
     <p class="mt-4 text-base/relaxed md:text-lg">共十位选手提交了有效作品。为了庆祝农历小年，胜者得到了一箱梭子蟹，第二名是一箱大虾，第三名则是一箱墨鱼仔。</p>
     <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
       <div>
-        <img src="/image/project/construct/2023-02-02-14.43.20-1-1256x672.png" class="w-full" alt="第一届现场" />
-        <p class="mt-2 text-center text-gray">第一届现场</p>
-      </div>
+
+![第一届现场](/image/project/construct/2023-02-02-14.43.20-1-1256x672.png){.w-full}
+
+<ImageText align="center">第一届现场</ImageText>
+
+</div>
       <div>
-        <img src="/image/project/construct/1-1-1256x707.png" class="w-full" alt="第一届冠军作品" />
-        <p class="mt-2 text-center text-gray">冠军作品 沐柠柠</p>
-      </div>
+
+![第一届冠军作品](/image/project/construct/1-1-1256x707.png){.w-full}
+
+<ImageText align="center">冠军作品 沐柠柠</ImageText>
+
+</div>
     </div>
   </div>
   <div class="not-prose bg-white shadow-lg p-8 mb-8">
@@ -51,13 +57,19 @@ subtitle: "能力与智谋的较量。"
     <p class="mt-4 text-base/relaxed md:text-lg">共8位选手提交了有效作品。其中一位选手是外校友人，凭借着其优秀的建筑能力，摘得桂冠，获得了下一周餐点免单的奖励。</p>
     <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
       <div>
-        <img src="/image/project/construct/2023-04-05-22.41.35-1256x768.png" class="w-full" alt="第二届现场" />
-        <p class="mt-2 text-center text-gray">第二届现场</p>
-      </div>
+
+![第二届现场](/image/project/construct/2023-04-05-22.41.35-1256x768.png){.w-full}
+
+<ImageText align="center">第二届现场</ImageText>
+
+</div>
       <div>
-        <img src="/image/project/construct/1-2-1256x707.png" class="w-full" alt="第二届冠军作品" />
-        <p class="mt-2 text-center text-gray">冠军作品 脚丫（外校）</p>
-      </div>
+
+![第二届冠军作品](/image/project/construct/1-2-1256x707.png){.w-full}
+
+<ImageText align="center">冠军作品 脚丫（外校）</ImageText>
+
+</div>
     </div>
   </div>
   <div class="not-prose bg-white shadow-lg p-8">
@@ -65,13 +77,19 @@ subtitle: "能力与智谋的较量。"
     <p class="mt-4 text-base/relaxed md:text-lg">第一次正式向全国高校MC圈开展的比赛，共10位选手提交了有效作品。其中来自东南大学的辞源鬼凭借着优秀的建筑水平夺得冠军，赢得200人民币奖金。第四届于2023年5月3日举办，本社第一次使用创新方式举办：比赛提供了一个玩偶屋，要求参赛者使用任何方式填满玩偶屋至少两个空格，顾梵凭借对新主题的有趣理解得到第一名。</p>
     <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
       <div>
-        <img src="/image/project/construct/2023-05-04-11.31.15-1256x672.png" class="w-full" alt="第三届现场" />
-        <p class="mt-2 text-center text-gray">第三届现场</p>
-      </div>
+
+![第三届现场](/image/project/construct/2023-05-04-11.31.15-1256x672.png){.w-full}
+
+<ImageText align="center">第三届现场</ImageText>
+
+</div>
       <div>
-        <img src="/image/project/construct/2-1256x707.png" class="w-full" alt="第三届冠军作品" />
-        <p class="mt-2 text-center text-gray">冠军作品 辞源鬼（东南大学）</p>
-      </div>
+
+![第三届冠军作品](/image/project/construct/2-1256x707.png){.w-full}
+
+<ImageText align="center">冠军作品 辞源鬼（东南大学）</ImageText>
+
+</div>
     </div>
   </div>
 </div>

@@ -37,9 +37,12 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
   <div class="not-prose bg-white shadow-lg p-8">
     <p class="text-2xl font-ysumc">机械动力生存服 2022.5</p>
     <div class="mt-6">
-      <img src="/image/project/server/800px-1-800x428.png" class="w-full" alt="机械动力生存服" />
-      <p class="mt-4 text-center text-gray">秋田同学在服务器里吸猫</p>
-    </div>
+
+![机械动力生存服](/image/project/server/800px-1-800x428.png){.w-full}
+
+<ImageText align="center">秋田同学在服务器里吸猫</ImageText>
+
+</div>
   </div>
 </div>
 
@@ -47,16 +50,22 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
 <template #left>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/server/800px-1-800x450.png" class="w-full" alt="原版三周目" />
-  <p class="mt-4 text-center text-gray">原版三周目 桑梓巅 2023.1</p>
+
+![原版三周目](/image/project/server/800px-1-800x450.png){.w-full}
+
+<ImageText align="center">原版三周目 桑梓巅 2023.1</ImageText>
+
 </div>
 
 </template>
 <template #right>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/server/qq20230202151708-1256x665.jpeg" class="w-full" alt="原版三周目" />
-  <p class="mt-4 text-center text-gray">原版三周目的量产机器</p>
+
+![原版三周目](/image/project/server/qq20230202151708-1256x665.jpeg){.w-full}
+
+<ImageText align="center">原版三周目的量产机器</ImageText>
+
 </div>
 
 </template>
@@ -72,16 +81,22 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
 <template #left>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/server/qq20230202153230-1896x923.png" class="w-full" alt="燕大跑跑乐" />
-  <p class="mt-4 text-center text-gray">第一次活动《燕大跑跑乐》</p>
+
+![燕大跑跑乐](/image/project/server/qq20230202153230-1896x923.png){.w-full}
+
+<ImageText align="center">第一次活动《燕大跑跑乐》</ImageText>
+
 </div>
 
 </template>
 <template #right>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/server/qq20230202153855-1256x686.png" class="w-full" alt="新春联谊会" />
-  <p class="mt-4 text-center text-gray">第一届《新春联谊会》现场</p>
+
+![新春联谊会](/image/project/server/qq20230202153855-1256x686.png){.w-full}
+
+<ImageText align="center">第一届《新春联谊会》现场</ImageText>
+
 </div>
 
 </template>

@@ -21,16 +21,14 @@ const { social, groups, license, icp } = appConfig.footer
             />
           </NuxtLink>
           <div class="mt-4 flex md:mt-0 md:gap-2">
-            <a
+            <AutoLink
               v-for="item in social"
               :key="item.name"
-              :href="item.to"
-              target="_blank"
-              rel="noopener"
+              :to="item.to"
               class="flex h-10 w-10 items-center justify-center"
             >
               <Icon :name="item.icon" class="size-5" />
-            </a>
+            </AutoLink>
           </div>
         </div>
         <div class="col-span-6 md:col-span-3" />
@@ -53,13 +51,9 @@ const { social, groups, license, icp } = appConfig.footer
         <div class="mr-4 text-[0.7rem] md:text-sm">
           {{ new Date().getFullYear() }} © {{ license }}
         </div>
-        <a
-          :href="icp.to"
-          target="_blank"
-          rel="noopener"
-          class="mr-4 text-[0.7rem] md:text-sm"
-          >{{ icp.text }}</a
-        >
+        <AutoLink :to="icp.to" class="mr-4 text-[0.7rem] md:text-sm">{{
+          icp.text
+        }}</AutoLink>
       </div>
     </div>
   </footer>

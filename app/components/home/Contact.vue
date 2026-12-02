@@ -22,12 +22,10 @@ const items = [
         或在皮肤站注册一个账号，直接开玩！
       </p>
       <div class="ml-auto mt-4 flex justify-center gap-4 md:mt-0">
-        <a
+        <AutoLink
           v-for="item in items"
           :key="item.name"
-          :href="item.to"
-          target="_blank"
-          rel="noopener"
+          :to="item.to"
           class="flex h-14 w-14 items-center justify-center rounded-full border-2"
           :class="props.dark ? 'border-white' : 'border-gray4'"
         >
@@ -36,7 +34,7 @@ const items = [
             class="size-8"
             :class="props.dark ? 'text-white' : 'text-gray4'"
           />
-        </a>
+        </AutoLink>
       </div>
     </div>
   </div>

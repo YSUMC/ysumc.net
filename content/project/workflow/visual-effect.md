@@ -25,25 +25,34 @@ Minecraft以方块为单位元的游戏玩法让其得以成为各位玩家挥�
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14">
   <div class="not-prose bg-white shadow-lg p-6">
-    <img src="/image/project/workflow/0rcbjp3dinf8jq2c-816x450.png" class="w-full" alt="样本渲染测试" />
-    <p class="mt-4 text-center text-gray">样本渲染测试（太空电梯复原 弹射塔部分）</p>
-  </div>
+
+![样本渲染测试](/image/project/workflow/0rcbjp3dinf8jq2c-816x450.png){.w-full}
+
+<ImageText align="center">样本渲染测试（太空电梯复原 弹射塔部分）</ImageText>
+
+</div>
 </div>
 
 <TwoColumn>
 <template #left>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/workflow/1-816x459.png" class="w-full" alt="外宣用渲染" />
-  <p class="mt-4 text-center text-gray">展示外宣用渲染（燕山大学复原计划 西校区）</p>
+
+![外宣用渲染](/image/project/workflow/1-816x459.png){.w-full}
+
+<ImageText align="center">展示外宣用渲染（燕山大学复原计划 西校区）</ImageText>
+
 </div>
 
 </template>
 <template #right>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/workflow/linglong-3-816x459.png" class="w-full" alt="个人建筑渲染" />
-  <p class="mt-4 text-center text-gray">个人建筑渲染（玲珑塔复原 社员作品）</p>
+
+![个人建筑渲染](/image/project/workflow/linglong-3-816x459.png){.w-full}
+
+<ImageText align="center">个人建筑渲染（玲珑塔复原 社员作品）</ImageText>
+
 </div>
 
 </template>
@@ -61,16 +70,22 @@ Minecraft虽然拥有着强大的创造性，但是仍旧拥有着诸多限制�
 <template #left>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/workflow/8rcokd5epce5ed-1920x1058.png" class="w-full" alt="超大规模建筑渲染" />
-  <p class="mt-4 text-center text-base/relaxed md:text-lg">超大规模建筑可以利用渲染软件实现游戏内难以实现或无法实现的视觉效果，令人眼前一亮。</p>
+
+![超大规模建筑渲染](/image/project/workflow/8rcokd5epce5ed-1920x1058.png){.w-full}
+
+<p class="mt-4 text-center text-base/relaxed md:text-lg">超大规模建筑可以利用渲染软件实现游戏内难以实现或无法实现的视觉效果，令人眼前一亮。</p>
+
 </div>
 
 </template>
 <template #right>
 
 <div class="not-prose bg-white shadow-lg p-6">
-  <img src="/image/project/workflow/sev-2-816x1255.png" class="w-full" alt="分段建筑拼合" />
-  <p class="mt-4 text-center text-base/relaxed md:text-lg">利用3D视效软件，将游戏内因为超高需要分段制作的建筑拼合在一起进行渲染，以确定其最终效果是否符合预期。</p>
+
+![分段建筑拼合](/image/project/workflow/sev-2-816x1255.png){.w-full}
+
+<p class="mt-4 text-center text-base/relaxed md:text-lg">利用3D视效软件，将游戏内因为超高需要分段制作的建筑拼合在一起进行渲染，以确定其最终效果是否符合预期。</p>
+
 </div>
 
 </template>

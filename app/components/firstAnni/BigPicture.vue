@@ -6,8 +6,8 @@
       class="w-full"
       alt="《新春联谊会》合影"
     />
-    <p class="my-2 text-center text-xs text-gray">
+    <ImageText align="center">
       燕山大学Minecraft学生同好者协会　《新春联谊会》合影
-    </p>
+    </ImageText>
   </div>
 </template>
