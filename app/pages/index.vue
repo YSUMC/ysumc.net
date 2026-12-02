@@ -112,11 +112,10 @@ useHead({ link: [{ rel: 'canonical', href: 'https://ysumc.net/' }] })
       >
     </div>
     <JoinUs /><HomeContact /><HomeMuaBanner />
-    <HomeCountdown
-      :time="birthday"
-      title="距离社团生日还剩下："
-      image="/image/index/Countdown.png"
-      >2022年9月13日，燕山大学Minecraft学生同好者协会成立。<br />每年这一天，我们都会带着新的惊喜回来。</HomeCountdown
-    >
+    <Hero variant="inline" image="/image/index/Countdown.png" dark="0.5">
+      <HomeCountdown :time="birthday" title="距离社团生日还剩下：" class="py-14"
+        >2022年9月13日，燕山大学Minecraft学生同好者协会成立。<br />每年这一天，我们都会带着新的惊喜回来。</HomeCountdown
+      >
+    </Hero>
   </div>
 </template>

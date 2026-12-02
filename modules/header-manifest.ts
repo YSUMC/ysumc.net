@@ -5,7 +5,6 @@ import { parseMarkdown } from '@nuxtjs/mdc/runtime'
 import { parse } from 'vue/compiler-sfc'
 import {
   immersiveComponentName,
-  isCountdownImmersive,
   normalizeHeaderPath,
   type HeaderManifest,
 } from '../shared/header'
@@ -83,32 +82,11 @@ function resolveFirstVisual(nodes: TemplateNode[] | undefined): {
   }
 }
 
-function readStaticProp(
-  node: TemplateNode,
-  name: string,
-): { known: boolean; value?: unknown } {
-  let known = true
-  let value: unknown
-  for (const prop of node.props ?? []) {
-    if (prop.type === 6 && prop.name === name) {
-      value = prop.value?.content
-    } else if (prop.type === 7 && prop.name === 'bind') {
-      if (prop.arg?.content === name) known = false
-      else if (!prop.arg?.content) known = false
-    }
-  }
-  return { known, value }
-}
-
 function classifyImmersiveNode(node: TemplateNode): Inferred {
   if (node.type !== 1) return { immersive: false, confident: true }
-  const name = immersiveComponentName(node.tag ?? '')
-  if (!name) return { immersive: false, confident: true }
-  if (name === 'Hero') return { immersive: true, confident: true }
-  const image = readStaticProp(node, 'image')
   return {
-    immersive: image.known && isCountdownImmersive(image.value),
-    confident: image.known,
+    immersive: immersiveComponentName(node.tag ?? '') === 'Hero',
+    confident: true,
   }
 }
 
@@ -131,17 +109,8 @@ function meaningfulHastNodes(nodes: HastNode[] | undefined): HastNode[] {
 function classifyHastNode(node: HastNode): Inferred {
   if (node.type === 'text') return { immersive: false, confident: true }
   if (node.type !== 'element') return { immersive: false, confident: true }
-  const name = immersiveComponentName(node.tag ?? '')
-  if (!name) return { immersive: false, confident: true }
-  if (name === 'Hero') return { immersive: true, confident: true }
-  const props = node.props ?? {}
-  if (
-    Object.keys(props).some((key) => key.startsWith(':') || key === 'v-bind')
-  ) {
-    return { immersive: false, confident: false }
-  }
   return {
-    immersive: isCountdownImmersive(props.image),
+    immersive: immersiveComponentName(node.tag ?? '') === 'Hero',
     confident: true,
   }
 }
