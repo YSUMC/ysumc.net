@@ -58,7 +58,7 @@ MCBBS和英伟达一起搞了个比赛，名字长到我甚至都不是很想在
 不得不说有钱能使鬼推磨，我在当时甚至突破了一个个人记录：在三天完成了十四座建筑。
 
 ![东校区原始规划](/image/article/PixelYSU.png)
-<ImageText align="center">《像素燕大》东校区原始规划 2022.4（完整记录见<a href="/project/work/pixel-ysu/" class="text-blue-dark underline">复原计划项目页</a>）</ImageText>
+<ImageText align="center">《像素燕大》东校区原始规划 2022.4（完整记录见[复原计划项目页](/project/work/pixel-ysu/)）</ImageText>
 
 但关注比赛的不会只有我们，项目开始两周后，一个人敲响了我们的房门，他也听说了这个比赛，打算在我们群里呼朋引伴复原燕大。
 
@@ -83,7 +83,7 @@ MCBBS和英伟达一起搞了个比赛，名字长到我甚至都不是很想在
 在项目取得巨大影响的时候，比赛结果也下来了。果真是强中自有强中手，我们一个月的爆肝也比不过人家三年多的努力，我们最终得到了二等奖，一个运动相机，挂在闲鱼上卖掉也够我们快乐一阵子了。
 
 ![太空电梯复原](/image/article/SEV.png)
-<ImageText align="center">《太空电梯1:1复原》样本渲染，见<a href="/gallery/" class="text-blue-dark underline">画廊</a>与<a href="/project/workflow/3d-print/" class="text-blue-dark underline">3D打印工作流</a></ImageText>
+<ImageText align="center">《太空电梯1:1复原》样本渲染，见[画廊](/gallery/)与[3D打印工作流](/project/workflow/3d-print/)</ImageText>
 
 亚铭表示自己复刻学校纯为情怀并不图钱，把卖来的钱都交给了我们来分，但是这几个月发生了这么多事情，我和社长的心态或许也有了点微妙的变化。于是一个比燕山大学服务器更宏大的想法逐渐产生了。
 

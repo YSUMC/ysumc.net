@@ -11,7 +11,7 @@ date: 2025-04-02
 # 部分 100 分钟建筑赛经验
 
 ![文章题图](/image/article/SpringFestival.png)
-<ImageText align="center">100分钟建筑赛现场（活动介绍见<a href="/project/activity/100min-construct/" class="text-blue-dark underline">这里</a>）</ImageText>
+<ImageText align="center">100分钟建筑赛现场（活动介绍见[这里](/project/activity/100min-construct/)）</ImageText>
 
 ## 引言
 
