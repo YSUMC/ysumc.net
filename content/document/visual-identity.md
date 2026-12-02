@@ -19,8 +19,10 @@ title: "视觉识别标准"
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14">
   <div class="not-prose bg-white shadow-lg p-10 text-center">
-    <img src="/image/document/vis/1-1256x1257.png" class="mx-auto h-64" alt="YSUMC 社徽" />
-  </div>
+
+![YSUMC 社徽](/image/document/vis/1-1256x1257.png){.mx-auto.h-64}
+
+</div>
 </div>
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
@@ -39,14 +41,20 @@ title: "视觉识别标准"
 
 <div class="max-w-7xl mx-6 xl:mx-auto my-14 grid grid-cols-1 md:grid-cols-3 gap-8">
   <div class="not-prose bg-white shadow-lg p-10 text-center">
-    <img src="/image/document/vis/1-816x816.png" class="mx-auto h-40" alt="扁平化社徽" />
-  </div>
+
+![扁平化社徽](/image/document/vis/1-816x816.png){.mx-auto.h-40}
+
+</div>
   <div class="not-prose bg-white shadow-lg p-10 text-center">
-    <img src="/image/document/vis/2-816x816.png" class="mx-auto h-40" alt="扁平化社徽" />
-  </div>
+
+![扁平化社徽](/image/document/vis/2-816x816.png){.mx-auto.h-40}
+
+</div>
   <div class="not-prose bg-white shadow-lg p-10 text-center">
-    <img src="/image/document/vis/3-816x816.png" class="mx-auto h-40" alt="扁平化社徽" />
-  </div>
+
+![扁平化社徽](/image/document/vis/3-816x816.png){.mx-auto.h-40}
+
+</div>
 </div>
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
@@ -165,16 +173,22 @@ title: "视觉识别标准"
 <template #left>
 
 <div class="not-prose bg-white shadow-lg p-10 text-center">
-  <img src="/image/document/vis/mua-1-816x816.png" class="mx-auto h-40" alt="MUA 徽标" />
-  <ImageText align="center">MUA 徽标</ImageText>
+
+![MUA 徽标](/image/document/vis/mua-1-816x816.png){.mx-auto.h-40}
+
+<ImageText align="center">MUA 徽标</ImageText>
+
 </div>
 
 </template>
 <template #right>
 
 <div class="not-prose bg-white shadow-lg p-10 text-center">
-  <img src="/image/document/vis/mua-qtm-816x816.png" class="mx-auto h-40" alt="描边徽标" />
-  <ImageText align="center">特殊情况下的描边徽标</ImageText>
+
+![描边徽标](/image/document/vis/mua-qtm-816x816.png){.mx-auto.h-40}
+
+<ImageText align="center">特殊情况下的描边徽标</ImageText>
+
 </div>
 
 </template>
