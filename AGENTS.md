@@ -6,7 +6,7 @@
 - 首页文案、模块内容和模块顺序不可调整。有效旧站正文不得改写或删减。
 - `projects`、`documents`、`articles` 三个 collection 分别承载项目、资料和根路径文章。`tags` 只存 metadata，不新增标签、筛选或搜索界面。
 - 内容页排版由 frontmatter 的 `layout` 决定：`article` 表示顶部 384px 横幅 + 正文窄栏，缺省表示正文自带 `<Hero>`。不要把排版判断写成路由前缀或特例路径。
-- Markdown 里的内容组件写成单行标签，例如 `<Hero image="/image/x.png" title="标题"></Hero>`。跨行的标签会被 CommonMark 当成普通段落转义，页面会静默丢掉整块内容并把标签字面量显示出来；组件必须放在 `app/components/content/` 才能被 MDC 按无前缀名解析；`::组件{…}` 块语法必须以 `::` 收尾，否则后续内容会被当成它的子节点丢掉。`pnpm verify` 会拦截“标签被转义”这一类问题。
+- Markdown 里的内容组件写成单行标签，例如 `<Hero image="/image/x.png" title="标题"></Hero>`。跨行的标签会被 CommonMark 当成普通段落转义，页面会静默丢掉整块内容并把标签字面量显示出来；组件必须放在 `app/components/content/` 才能被 MDC 按无前缀名解析；`::组件{…}` 块语法必须以 `::` 收尾，否则后续内容会被当成它的子节点丢掉。双列内容统一用 `::TwoColumn` + `#left`/`#right` + 结束 `::`，不要使用 HTML `<TwoColumn><template #…>` 形式；后者会把后续正文归入默认插槽并静默丢弃。`pnpm verify` 会同时检查转义标签、TwoColumn 插槽边界与关键正文是否出现在 SSR 中。
 - 不实现旧 `.html` redirect、alias 或 CDN 兼容规则。
 
 ## 组件与样式
