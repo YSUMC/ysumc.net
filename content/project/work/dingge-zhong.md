@@ -34,8 +34,8 @@ date: 2023-08-01
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 展示形式
 
@@ -44,16 +44,14 @@ date: 2023-08-01
 - 与校史档案馆资料联动
 - 配合《云游燕大》导览系统使用
 
-</template>
-<template #right>
+#right
 
 ## 当前状态
 
 项目已写入计划，正在筹备中。<br />
 将视《云游燕大》的进度适时启动。
 
-</template>
-</TwoColumn>
+::
 
 <CenterText title="百年燕大">从一张照片开始，走进那个年代的燕大精神。</CenterText>
 

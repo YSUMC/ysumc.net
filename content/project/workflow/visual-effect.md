@@ -33,8 +33,8 @@ Minecraft以方块为单位元的游戏玩法让其得以成为各位玩家挥�
 </div>
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -44,8 +44,7 @@ Minecraft以方块为单位元的游戏玩法让其得以成为各位玩家挥�
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -55,8 +54,7 @@ Minecraft以方块为单位元的游戏玩法让其得以成为各位玩家挥�
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 
@@ -66,8 +64,8 @@ Minecraft虽然拥有着强大的创造性，但是仍旧拥有着诸多限制�
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -77,8 +75,7 @@ Minecraft虽然拥有着强大的创造性，但是仍旧拥有着诸多限制�
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -88,8 +85,7 @@ Minecraft虽然拥有着强大的创造性，但是仍旧拥有着诸多限制�
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 

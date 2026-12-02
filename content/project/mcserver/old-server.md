@@ -47,22 +47,20 @@ subtitle: "这个不堪一击的服务器是一切的原点。"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 遗产
 
 虽然服务器本身并不成功，但部分《原初燕大服》的玩家也选择加入了燕山大学Minecraft同好群体的运营团队，他们也成为了如今燕山大学Minecraft学生同好者协会的**中流砥柱**。
 
-</template>
-<template #right>
+#right
 
 ## 光荣退休
 
 2022年5月，一场别开生面的会议随着《原初燕大服》的最后一次启动而进行。会议决定了建设全新的燕山大学服务器，并借助着《燕山大学复原计划》的影响力，建设燕山大学Minecraft学生同好者协会。会议结束后，原初燕大服“光荣退休”。
 
-</template>
-</TwoColumn>
+::
 
 <CenterText title="后来">从原初燕大服到燕山大学服务器，从一个人丢档到八百人的社团。完整的故事见《我从哪里来》。</CenterText>
 

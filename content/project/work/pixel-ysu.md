@@ -29,8 +29,8 @@ tags:
 
 </Introduction>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -40,8 +40,7 @@ tags:
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -51,8 +50,7 @@ tags:
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="center-block">
 

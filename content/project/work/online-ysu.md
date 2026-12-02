@@ -49,22 +49,20 @@ subtitle: "游戏中的燕大魅力丝毫不减。"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ### 内部结构方面
 
 《云游燕大》将采用“部分建筑内部观览”的办法，独立制作部分建筑的内部结构，并将内部结构和外部建筑使用**“沉浸式传送门”（Immersive Portals）**进行连接。这种办法可以将建筑的外部结构和内部结构独立开来，并为建筑内部结构的营造提供更加弹性的选择，令观者能够在舒适的尺度上进行观览。与此同时，社团将会灵活运用沉浸式传送门的特点，营造更加生动的观感。
 
-</template>
-<template #right>
+#right
 
 ### 细节营造方面
 
 《云游燕大》则使用了**“时装工坊”（Armourer's Workshop）**来营造部分原版游戏难以表现的细节，例如浮雕，窗框等难以在正常尺度中优雅表现的硬装。但过多的细节结构将对电脑的性能造成极大的挑战，所以在细节方面，社团仍旧秉承着“能少则少”的态度，尽量在原版中复原校园的更多细节。
 
-</template>
-</TwoColumn>
+::
 
 <div class="center-block">
 
@@ -78,8 +76,8 @@ subtitle: "游戏中的燕大魅力丝毫不减。"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 特性
 
@@ -88,16 +86,14 @@ subtitle: "游戏中的燕大魅力丝毫不减。"
 - 支持VR设备完全沉浸式体验
 - 与《像素燕大》复原成果深度整合
 
-</template>
-<template #right>
+#right
 
 ## 当前状态
 
 该项目正在开发中，目前为WIP状态。<br />
 我们会陆续放出预览与测试入口，敬请期待。
 
-</template>
-</TwoColumn>
+::
 
 <TextCard title="先去别处看看" :action-button="{text: '打开全导览图', link: '/map/'}">
 在系统正式上线前，您可以先通过《像素燕大》全导览图俯瞰整个校园。

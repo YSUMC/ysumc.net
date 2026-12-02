@@ -94,8 +94,8 @@ subtitle: "能力与智谋的较量。"
   </div>
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 规则
 
@@ -105,16 +105,14 @@ subtitle: "能力与智谋的较量。"
 - 允许单人或组队参赛
 - 评委十分制打分取平均
 
-</template>
-<template #right>
+#right
 
 ## 经验谈
 
 我们整理了完整的活动复盘与经验总结，<br />
 参赛前不妨一读。
 
-</template>
-</TwoColumn>
+::
 
 <JoinUs />
 

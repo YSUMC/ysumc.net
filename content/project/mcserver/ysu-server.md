@@ -46,8 +46,8 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
   </div>
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -57,8 +57,7 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -68,8 +67,7 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="center-block">
 
@@ -77,8 +75,8 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -88,8 +86,7 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -99,8 +96,7 @@ subtitle: "为燕山大学Minecraft爱好者搭建起的平台。"
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 

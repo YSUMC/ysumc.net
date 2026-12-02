@@ -45,8 +45,8 @@ subtitle: "薪火相传的意义。"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 培训内容
 
@@ -55,16 +55,14 @@ subtitle: "薪火相传的意义。"
 - 运维部：服务器、官网、皮肤站运维
 - 宣传部：设计工具与内容创作
 
-</template>
-<template #right>
+#right
 
 ## 教材
 
 部分培训教材已整理成教程公开，<br />
 例如《Axiom 的基础科普与使用方法》。
 
-</template>
-</TwoColumn>
+::
 
 <JoinUs />
 

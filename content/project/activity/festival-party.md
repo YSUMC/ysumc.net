@@ -29,8 +29,8 @@ subtitle: "每逢佳节便会到来的欢庆。"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -40,8 +40,7 @@ subtitle: "每逢佳节便会到来的欢庆。"
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -51,11 +50,10 @@ subtitle: "每逢佳节便会到来的欢庆。"
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 往期活动
 
@@ -63,16 +61,14 @@ subtitle: "每逢佳节便会到来的欢庆。"
 - 中秋建筑赛
 - 期末季减压联机
 
-</template>
-<template #right>
+#right
 
 ## 如何参加
 
 联谊会通过QQ群与服务器内公告发布。<br />
 所有外部成员均可参加，无需任何费用。
 
-</template>
-</TwoColumn>
+::
 
 <JoinUs />
 

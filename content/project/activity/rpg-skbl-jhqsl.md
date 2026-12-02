@@ -48,8 +48,8 @@ subtitle: "在逆境中重燃希望。"
 </div>
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 玩法
 
@@ -59,8 +59,7 @@ subtitle: "在逆境中重燃希望。"
 - 大量原创地图建筑
 - 多人协作探险与解谜
 
-</template>
-<template #right>
+#right
 
 ## 回顾
 
@@ -68,8 +67,7 @@ subtitle: "在逆境中重燃希望。"
 感谢每一位参与者的热情，我们在异世界中再见。<br />
 “时空悖论”系列后续作品敬请期待。
 
-</template>
-</TwoColumn>
+::
 
 <JoinUs />
 

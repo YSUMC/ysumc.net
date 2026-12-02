@@ -71,22 +71,20 @@ title: "视觉识别标准"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ![视频使用样例](/image/document/vis/08d97ve8ka09rt3w5xf-1119x630.png){.w-full.shadow-lg}
 
 <ImageText align="center">扁平化社徽在视频上的使用样例（《像素燕大》宣传视频）</ImageText>
 
-</template>
-<template #right>
+#right
 
 ![宣传图使用样例](/image/document/vis/ihzhqgyinq827dtj7w3-1387x780.png){.w-full.shadow-lg}
 
 <ImageText align="center">扁平化社徽在宣传图片上的使用样例（新春联谊会宣传图）</ImageText>
 
-</template>
-</TwoColumn>
+::
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 
@@ -169,8 +167,8 @@ title: "视觉识别标准"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-10 text-center">
 
@@ -180,8 +178,7 @@ title: "视觉识别标准"
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-10 text-center">
 
@@ -191,8 +188,7 @@ title: "视觉识别标准"
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 

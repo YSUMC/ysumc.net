@@ -27,8 +27,8 @@ Minecraft可以视作是一个学习成本低的建模软件，也拥有着较�
 </div>
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -38,8 +38,7 @@ Minecraft可以视作是一个学习成本低的建模软件，也拥有着较�
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -49,8 +48,7 @@ Minecraft可以视作是一个学习成本低的建模软件，也拥有着较�
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 
@@ -76,8 +74,8 @@ Minecraft可以视作是一个学习成本低的建模软件，也拥有着较�
 </div>
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -87,8 +85,7 @@ Minecraft可以视作是一个学习成本低的建模软件，也拥有着较�
 
 </div>
 
-</template>
-<template #right>
+#right
 
 <div class="not-prose bg-white shadow-lg p-6">
 
@@ -98,8 +95,7 @@ Minecraft可以视作是一个学习成本低的建模软件，也拥有着较�
 
 </div>
 
-</template>
-</TwoColumn>
+::
 
 <div class="max-w-5xl mx-6 xl:mx-auto my-14 text-base/relaxed md:text-lg">
 

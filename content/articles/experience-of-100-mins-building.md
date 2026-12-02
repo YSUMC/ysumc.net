@@ -63,23 +63,20 @@ date: 2025-04-02
 
 早期的 100 分钟建筑赛选题仍旧是比较“泛”的（第一届《泉》，第二届《地标》），这让每一个人对赛题的理解都会出现极大的扩散性，结果就是做什么的都有。
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ![第一届现场](/image/experience-of-100-mins-building/2.png)
 
 <ImageText>第一届现场</ImageText>
 
-</template>
-
-<template #right>
+#right
 
 ![第二届现场](/image/experience-of-100-mins-building/3.png)
 
 <ImageText>第二届现场</ImageText>
 
-</template>
-</TwoColumn>
+::
 
 后来到了第三届 100 分钟建筑赛，《花解语，鸟自鸣，雨喃呢》。赛题倒是很明确了，但是赛题本身太难去理解了（几乎所有人听到这个赛题都蒙了一下），结果就是因为每个人理解力不同，能理解赛题并制作出来的基本上都是前或现建筑佬，萌新几乎无法正常会意并进行建筑，只能疯狂种大树。
 
@@ -135,23 +132,20 @@ date: 2025-04-02
 
 </TextCard>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ![第一届现场，3号，4号，6号，7号全占满了地。](/image/experience-of-100-mins-building/6.png)
 
 <ImageText>第一届现场，3 号，4 号，6 号，7 号全占满了地。</ImageText>
 
-</template>
-
-<template #right>
+#right
 
 ![第三届现场，9号占满了用地，而优胜作品和亚军作品实际上并未在意用地大小的问题。](/image/experience-of-100-mins-building/7.png)
 
 <ImageText>第三届现场，9 号占满了用地，而优胜作品和亚军作品实际上并未在意用地大小的问题。</ImageText>
 
-</template>
-</TwoColumn>
+::
 
 有些时候也并不一定只需要传统的用地来举行 100 分钟建筑赛：第四届 100 分钟建筑赛开始，建筑用地就开始逐渐转向“有趣”的方向，也会根据赛题来规定不同种类的用地了！
 
@@ -165,23 +159,20 @@ date: 2025-04-02
 
 </TextCard>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ![第四届现场](/image/experience-of-100-mins-building/8.png)
 
 <ImageText>第四届现场</ImageText>
 
-</template>
-
-<template #right>
+#right
 
 ![第五届现场](/image/experience-of-100-mins-building/9.png)
 
 <ImageText>第五届现场</ImageText>
 
-</template>
-</TwoColumn>
+::
 
 ![第六届现场（其中一名玩家的用地）](/image/experience-of-100-mins-building/10.png)
 

@@ -47,8 +47,8 @@ subtitle: "固体方块数达12亿，从整体到每个细节均无可挑剔。"
 
 </div>
 
-<TwoColumn>
-<template #left>
+::TwoColumn
+#left
 
 ## 工程信息
 
@@ -57,8 +57,7 @@ subtitle: "固体方块数达12亿，从整体到每个细节均无可挑剔。"
 - 复原比例：1:1
 - 状态：WIP
 
-</template>
-<template #right>
+#right
 
 ## 相关作品
 
@@ -66,8 +65,7 @@ subtitle: "固体方块数达12亿，从整体到每个细节均无可挑剔。"
 - 画廊：《模拟人生》（社员与太空电梯合影）
 - 3D打印工作流：以弹射塔结构调试打印机
 
-</template>
-</TwoColumn>
+::
 
 <CenterText title="提示">项目完成后本页将更新为完整介绍，敬请期待。</CenterText>
 
