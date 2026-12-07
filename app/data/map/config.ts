@@ -59,8 +59,8 @@ export const mapBounds: [[number, number], [number, number]] = [
   [0, 960],
 ]
 export const eggPositions: [number, number][] = [
-  [12045, 5820],
-  [6490, 4442],
-  [1655, 3721],
+  [11536, 5838],
+  [6785, 4422],
+  [2299, 3547],
 ]
 export const tileLayerUrl = '/map/tiles/512/zoom_{z}/tile_{x}_{y}.webp'

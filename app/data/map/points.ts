@@ -2,7 +2,7 @@ import type { MapPoint } from './types'
 
 export const points = [
   {
-    position: [5809, 3072],
+    position: [6166, 2867],
     title: '燕山大学Minecraft学生同好者协会',
     color: 'blueDark',
     label: ['地标'],
@@ -10,7 +10,7 @@ export const points = [
     buildingType: 'landmark',
   },
   {
-    position: [3460, 2000],
+    position: [3754, 1415],
     title: '信息科学与工程学院（信息馆1号楼）',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -18,7 +18,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [3125, 2164],
+    position: [3472, 1660],
     title: '信息科学与工程学院（信息馆2号楼）',
     color: 'blue',
     label: ['教学楼'],
@@ -26,7 +26,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [3758, 2160],
+    position: [4082, 1668],
     title: '理学院',
     color: 'blue',
     label: ['行政建筑'],
@@ -34,7 +34,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [3890, 2370],
+    position: [4272, 1982],
     title: '西里西亚智能科学与工程学院',
     color: 'blue',
     label: ['教学楼'],
@@ -42,7 +42,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [3354, 2571],
+    position: [3738, 2218],
     title: '康养人才培训中心',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -50,7 +50,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [3674, 2501],
+    position: [4000, 2119],
     title: '生命健康与智能医学学院（康养产业技术研究院）',
     color: 'blue',
     label: ['活动中心'],
@@ -58,7 +58,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [2226, 2979],
+    position: [2681, 2665],
     title: '艺术与设计学院（美术馆）',
     color: 'blue',
     label: ['教学楼'],
@@ -66,7 +66,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [2525, 3025],
+    position: [2991, 2751],
     title: '音乐馆',
     color: 'blue',
     label: ['教学楼'],
@@ -74,7 +74,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [2720, 3020],
+    position: [3170, 2732],
     title: '继续教育学院',
     color: 'blue',
     label: ['教学楼'],
@@ -82,7 +82,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [3252, 2744],
+    position: [3659, 2418],
     title: '经济管理学院',
     color: 'blue',
     label: ['教学楼'],
@@ -90,35 +90,35 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [1030, 2968],
+    position: [1493, 2612],
     title: '第四体育场',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [309, 2935],
+    position: [845, 2614],
     title: '体育馆（西）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [884, 3351],
+    position: [1447, 3073],
     title: '风雨球场（网球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [1314, 3367],
+    position: [1862, 3072],
     title: '风雨球场（篮球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [406, 3436],
+    position: [1076, 3212],
     title: '西区十三组团公寓（留学生和教职工公寓）',
     color: 'gray',
     label: ['学生宿舍'],
@@ -126,7 +126,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [304, 3691],
+    position: [1037, 3496],
     title: '西区十二组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -134,7 +134,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [1079, 3685],
+    position: [1764, 3508],
     title: '西区十一组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -142,7 +142,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [1000, 3918],
+    position: [1746, 3769],
     title: '西区十组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -150,7 +150,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [1680, 3884],
+    position: [2374, 3755],
     title: '西区九组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -158,7 +158,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [1640, 4130],
+    position: [2384, 4022],
     title: '西区八组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -166,7 +166,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [1622, 4453],
+    position: [2428, 4364],
     title: '西区七组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -174,7 +174,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [1587, 4734],
+    position: [2424, 4660],
     title: '西区六组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -182,7 +182,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [1029, 4535],
+    position: [1895, 4424],
     title: '西校区兴龙广缘',
     color: 'red',
     label: ['服务设施'],
@@ -190,7 +190,7 @@ export const points = [
     buildingType: 'live',
   },
   {
-    position: [1655, 3721],
+    position: [2299, 3547],
     title: '好仕来燕园餐厅',
     color: 'orange',
     label: ['餐厅'],
@@ -198,7 +198,7 @@ export const points = [
     buildingType: 'canteen',
   },
   {
-    position: [2049, 4305],
+    position: [2760, 4190],
     title: '西区浴池快递代收点',
     color: 'red',
     label: ['快递代收点'],
@@ -206,14 +206,14 @@ export const points = [
     buildingType: 'live',
   },
   {
-    position: [2232, 4315],
+    position: [2929, 4208],
     title: '西校区浴池',
     color: 'red',
     label: ['浴池'],
     buildingType: 'live',
   },
   {
-    position: [2369, 4650],
+    position: [3102, 4559],
     title: '燕山大学西校区食堂',
     color: 'orange',
     label: ['餐厅'],
@@ -221,7 +221,7 @@ export const points = [
     buildingType: 'canteen',
   },
   {
-    position: [2208, 5078],
+    position: [3014, 4983],
     title: '西区五组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -229,7 +229,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [2262, 5368],
+    position: [3092, 5261],
     title: '西区四组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -237,7 +237,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [3054, 4873],
+    position: [3737, 4796],
     title: '西区三组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -245,7 +245,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [3008, 5150],
+    position: [3717, 5064],
     title: '西区二组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -253,7 +253,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [2933, 5490],
+    position: [3695, 5394],
     title: '西区一组团公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -261,7 +261,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [3792, 5822],
+    position: [4483, 5709],
     title: '7号门',
     color: 'gate',
     label: ['校门'],
@@ -269,7 +269,7 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [2065, 2047],
+    position: [2327, 1454],
     title: '6号门',
     color: 'gate',
     label: ['校门'],
@@ -277,7 +277,7 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [9835, 3905],
+    position: [9940, 3855],
     title: '5号门',
     color: 'gate',
     label: ['校门'],
@@ -285,7 +285,7 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [3978, 4723],
+    position: [4550, 4671],
     title: '《大国重器》',
     color: 'blueDark',
     label: ['地标'],
@@ -293,7 +293,7 @@ export const points = [
     buildingType: 'landmark',
   },
   {
-    position: [3620, 4408],
+    position: [4188, 4320],
     title: '材料科学与工程学院 A楼',
     color: 'blue',
     label: ['教学楼'],
@@ -301,7 +301,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [3438, 4234],
+    position: [4011, 4139],
     title: '材料科学与工程学院 B楼',
     color: 'blue',
     label: ['教学楼'],
@@ -309,7 +309,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [3487, 4125],
+    position: [4044, 4022],
     title: '材料科学与工程学院 C楼',
     color: 'blue',
     label: ['教学楼'],
@@ -317,7 +317,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [3967, 4180],
+    position: [4491, 4086],
     title: '先进结构材料研究中心',
     color: 'blue',
     label: ['实验室'],
@@ -325,7 +325,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [3150, 3960],
+    position: [3719, 3838],
     title: '电气工程学院 A楼',
     color: 'blue',
     label: ['教学楼'],
@@ -333,7 +333,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [2897, 3802],
+    position: [3472, 3674],
     title: '电气工程学院 B楼',
     color: 'blue',
     label: ['教学楼'],
@@ -341,7 +341,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [2750, 3680],
+    position: [3311, 3521],
     title: '电气工程学院 C楼',
     color: 'blue',
     label: ['教学楼'],
@@ -349,7 +349,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [2601, 3550],
+    position: [3162, 3385],
     title: '电气工程学院 D楼',
     color: 'blue',
     label: ['教学楼'],
@@ -357,7 +357,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [3486, 3544],
+    position: [3991, 3395],
     title: '西区第一教学楼',
     color: 'blue',
     label: ['教学楼'],
@@ -365,7 +365,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [3754, 3718],
+    position: [4257, 3591],
     title: '西区第二教学楼',
     color: 'blue',
     label: ['教学楼'],
@@ -373,7 +373,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [4015, 3860],
+    position: [4509, 3751],
     title: '西区第三教学楼',
     color: 'blue',
     label: ['教学楼'],
@@ -381,7 +381,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [4158, 4041],
+    position: [4649, 3938],
     title: '西区第四教学楼',
     color: 'blue',
     label: ['教学楼'],
@@ -389,7 +389,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [4508, 5080],
+    position: [5029, 5020],
     title: '里仁办公楼',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -397,7 +397,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [5313, 5103],
+    position: [5736, 5061],
     title: '里仁教学楼（里A~里D）',
     color: 'blue',
     label: ['教学楼'],
@@ -405,7 +405,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [6045, 5125],
+    position: [6381, 5091],
     title: '里仁阶梯教室（里J）',
     color: 'blue',
     label: ['教学楼'],
@@ -413,7 +413,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [5300, 5615],
+    position: [5741, 5548],
     title: '图文信息楼（里T）与高压科学中心',
     color: 'blue',
     label: ['实验室'],
@@ -421,14 +421,14 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [4550, 5655],
+    position: [5093, 5574],
     title: '西校区大学生活动中心',
     color: 'blue',
     label: ['活动中心'],
     buildingType: 'building',
   },
   {
-    position: [6650, 5400],
+    position: [6904, 5365],
     title: '里仁实验楼',
     color: 'blue',
     label: ['实验室'],
@@ -436,35 +436,35 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [6849, 5160],
+    position: [7088, 5123],
     title: '风雨球场（网球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [7610, 5210],
+    position: [7753, 5185],
     title: '风雨球场（篮球，羽毛球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [8160, 5190],
+    position: [8239, 5175],
     title: '风雨球场（五人足球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [7430, 5600],
+    position: [7572, 5576],
     title: '第三体育场',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [8277, 3877],
+    position: [8455, 3844],
     title: '燕山大学图书馆（西）',
     color: 'blue',
     label: ['图书馆'],
@@ -472,23 +472,23 @@ export const points = [
     buildingType: 'library',
   },
   {
-    position: [4620, 3705],
-    title: '材料实验室（未复原）',
+    position: [4844, 3478],
+    title: '材料实验室',
     color: 'blue',
     label: ['实验室'],
-    text: '于2024下半年开始建设。<br />针对其的复原已写入计划。',
+    text: '于2024下半年开始建设。',
     buildingType: 'lab',
   },
   {
-    position: [7400, 3407],
-    title: '车辆测试场（未复原）',
+    position: [8248, 3312],
+    title: '车辆测试场',
     color: 'blue',
     label: ['实验室'],
-    text: '于2024下半年开始建设。<br />针对其的复原已写入计划。',
+    text: '于2024下半年开始建设。',
     buildingType: 'lab',
   },
   {
-    position: [6490, 4442],
+    position: [6785, 4422],
     title: '塔山',
     color: 'blueDark',
     label: ['地标'],
@@ -496,7 +496,7 @@ export const points = [
     buildingType: 'landmark',
   },
   {
-    position: [10104, 4626],
+    position: [10045, 4641],
     title: '燕宏桥',
     color: 'blueDark',
     label: ['地标'],
@@ -504,7 +504,7 @@ export const points = [
     buildingType: 'landmark',
   },
   {
-    position: [10539, 5046],
+    position: [10309, 5109],
     title: '智能制造交叉融合中心',
     color: 'blue',
     label: ['实验室'],
@@ -512,7 +512,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [11394, 4634],
+    position: [11223, 4664],
     title: '车辆与能源学院（车辆馆）',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -520,7 +520,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [11913, 4064],
+    position: [11835, 4071],
     title: '人文馆',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -528,7 +528,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [12268, 3747],
+    position: [12245, 3732],
     title: '东校区体育馆（体育学院）',
     color: 'blue',
     label: ['体育场馆'],
@@ -536,28 +536,28 @@ export const points = [
     buildingType: 'gym',
   },
   {
-    position: [12317, 3617],
+    position: [12363, 3562],
     title: '风雨球场（羽毛球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [13730, 3794],
+    position: [13651, 3787],
     title: '风雨球场（篮球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [13076, 3710],
+    position: [13060, 3681],
     title: '第二体育场',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [14519, 3767],
+    position: [14368, 3753],
     title: '3号门',
     color: 'gate',
     label: ['校门'],
@@ -565,7 +565,7 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [11272, 4317],
+    position: [11162, 4352],
     title: '4号门',
     color: 'gate',
     label: ['校门'],
@@ -573,7 +573,7 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [12314, 4469],
+    position: [12084, 4517],
     title: '东校区第四教学楼（马克思学院）',
     color: 'blue',
     label: ['教学楼'],
@@ -581,30 +581,30 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [12807, 4230],
+    position: [12562, 4220],
     title: '教职工活动中心',
     color: 'blue',
     label: ['活动中心'],
     buildingType: 'building',
   },
   {
-    position: [11388, 5137],
+    position: [11090, 5181],
     title: '重型机械协同创新中心',
     color: 'blue',
     label: ['实验室'],
     buildingType: 'lab',
   },
   {
-    position: [11742, 5422],
+    position: [11343, 5443],
     title: '东校区实验室建筑群',
     color: 'blue',
     label: ['实验室'],
     text: '机械工程学院，建筑工程与力学学院，车辆与能源工程学院的实验室。<br />燕翔车队的研发实验室也在这里，我们的大学生方程式赛车就从这里驶出。',
     buildingType: 'lab',
   },
-  // { position: [10973, 5565], title: '东校区浴池', color: 'blue' },
+  // { position: [10656, 5579], title: '东校区浴池', color: 'blue' },
   {
-    position: [11125, 5533],
+    position: [10674, 5611],
     title: '世纪楼',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -612,28 +612,28 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [10378, 5544],
+    position: [10128, 5561],
     title: '工程训练中心',
     color: 'blue',
     label: ['实验室'],
     buildingType: 'lab',
   },
   {
-    position: [10844, 5781],
+    position: [10474, 5798],
     title: '物理实验中心',
     color: 'blue',
     label: ['实验室'],
     buildingType: 'lab',
   },
   {
-    position: [10196, 5757],
+    position: [9942, 5754],
     title: '燕山大学印刷厂',
     color: 'blue',
     label: ['后勤建筑'],
     buildingType: 'building',
   },
   {
-    position: [11452, 6108],
+    position: [10935, 6103],
     title: '燕山大学图书馆（东）',
     color: 'blue',
     label: ['教学楼'],
@@ -641,7 +641,7 @@ export const points = [
     buildingType: 'library',
   },
   {
-    position: [11267, 6541],
+    position: [10709, 6482],
     title: '东校区第三教学楼',
     color: 'blue',
     label: ['教学楼'],
@@ -649,7 +649,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [12515, 6000],
+    position: [11885, 6014],
     title: '东校区第一教学楼',
     color: 'blue',
     label: ['教学楼'],
@@ -657,7 +657,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [11767, 5947],
+    position: [11253, 5958],
     title: '机械工程学院（机械馆）',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -665,7 +665,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [12331, 5603],
+    position: [11823, 5641],
     title: '东校区第二教学楼',
     color: 'blue',
     label: ['教学楼'],
@@ -673,7 +673,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [13215, 6038],
+    position: [12473, 6060],
     title: '建筑工程与力学学院（建筑馆）',
     color: 'blueDark',
     label: ['行政建筑'],
@@ -681,7 +681,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [12603, 6360],
+    position: [11878, 6341],
     title: '环境与化学工程学院（环化馆）',
     color: 'blue',
     label: ['实验室'],
@@ -689,7 +689,7 @@ export const points = [
     buildingType: 'lab',
   },
   {
-    position: [13925, 5485],
+    position: [13262, 5548],
     title: '燕大第一幼儿园',
     color: 'blue',
     label: ['教学楼'],
@@ -697,7 +697,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [14525, 6055],
+    position: [13601, 6092],
     title: '闲庭四艺酒店',
     color: 'blue',
     label: ['宾馆'],
@@ -705,7 +705,7 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [14438, 6391],
+    position: [13441, 6389],
     title: '2号门',
     color: 'gate',
     label: ['校门'],
@@ -713,7 +713,7 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [13219, 4934],
+    position: [12768, 5012],
     title: '燕大小区',
     color: 'gray',
     label: ['家属楼'],
@@ -721,28 +721,28 @@ export const points = [
     buildingType: 'building',
   },
   {
-    position: [13669, 6275],
+    position: [12829, 6275],
     title: '风雨球场（网球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [13448, 6521],
+    position: [12576, 6491],
     title: '风雨球场（羽毛球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [13089, 6783],
+    position: [12207, 6713],
     title: '风雨球场（篮球）',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [13105, 7016],
+    position: [12153, 6913],
     title: '1号门',
     color: 'gate',
     label: ['校门'],
@@ -750,14 +750,14 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [12132, 7186],
+    position: [11334, 7038],
     title: '第一体育场',
     color: 'blue',
     label: ['体育场馆'],
     buildingType: 'gym',
   },
   {
-    position: [11204, 7916],
+    position: [10432, 7617],
     title: '8号门',
     color: 'gate',
     label: ['校门'],
@@ -765,28 +765,28 @@ export const points = [
     buildingType: 'gate',
   },
   {
-    position: [11147, 7407],
+    position: [10460, 7207],
     title: '东校区大学生活动中心',
     color: 'blue',
     label: ['活动中心'],
     buildingType: 'building',
   },
   {
-    position: [11349, 7265],
+    position: [10655, 7095],
     title: '燕山大学校团委',
     color: 'redDark',
     label: ['团委'],
     buildingType: 'building',
   },
   {
-    position: [10381, 7061],
+    position: [9900, 6913],
     title: '高钢中心',
     color: 'blue',
     label: ['实验室'],
     buildingType: 'lab',
   },
   {
-    position: [10624, 7216],
+    position: [10080, 7044],
     title: '东校区生活服务楼',
     color: 'red',
     label: ['服务设施'],
@@ -794,7 +794,7 @@ export const points = [
     buildingType: 'live',
   },
   {
-    position: [10100, 6860],
+    position: [9693, 6736],
     title: '燕山大学中快餐厅',
     color: 'orange',
     label: ['餐厅'],
@@ -802,7 +802,7 @@ export const points = [
     buildingType: 'canteen',
   },
   {
-    position: [9784, 6756],
+    position: [9452, 6643],
     title: '外部水房',
     color: 'red',
     label: ['服务设施'],
@@ -810,7 +810,7 @@ export const points = [
     buildingType: 'live',
   },
   {
-    position: [9924, 6513],
+    position: [9595, 6437],
     title: '燕鸣湖餐厅',
     color: 'orange',
     label: ['餐厅'],
@@ -818,7 +818,7 @@ export const points = [
     buildingType: 'canteen',
   },
   {
-    position: [10228, 6420],
+    position: [9870, 6356],
     title: '民族餐厅与职工餐厅',
     color: 'orange',
     label: ['餐厅'],
@@ -826,7 +826,7 @@ export const points = [
     buildingType: 'canteen',
   },
   {
-    position: [9971, 5739],
+    position: [9740, 5741],
     title: '东校区第八公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -834,7 +834,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [9681, 6045],
+    position: [9446, 6017],
     title: '东校区第七公寓',
     color: 'gray',
     label: ['学生宿舍'],
@@ -842,7 +842,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [9456, 6281],
+    position: [9228, 6225],
     title: '至慧楼（东区五舍）',
     color: 'gray',
     label: ['学生宿舍'],
@@ -850,7 +850,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [9248, 6587],
+    position: [9016, 6490],
     title: '至雅楼（东区四舍）',
     color: 'gray',
     label: ['学生宿舍'],
@@ -858,7 +858,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [9508, 6880],
+    position: [9197, 6748],
     title: '至达楼（东区三舍）',
     color: 'gray',
     label: ['学生宿舍'],
@@ -866,7 +866,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [9897, 7131],
+    position: [9485, 6963],
     title: '至博楼（东区二舍）',
     color: 'gray',
     label: ['学生宿舍'],
@@ -874,7 +874,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [10296, 7405],
+    position: [9771, 7193],
     title: '至理楼（东区一舍）',
     color: 'gray',
     label: ['学生宿舍'],
@@ -882,7 +882,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [10726, 7662],
+    position: [10070, 7408],
     title: '至明楼（东区六舍）',
     color: 'gray',
     label: ['学生宿舍'],
@@ -890,7 +890,7 @@ export const points = [
     buildingType: 'dorm',
   },
   {
-    position: [9046, 6480],
+    position: [8949, 6378],
     title: '东校区快递代收点',
     color: 'red',
     label: ['快递代收点'],
@@ -898,7 +898,7 @@ export const points = [
     buildingType: 'live',
   },
   {
-    position: [10726, 6929],
+    position: [10202, 6804],
     title: '桥头堡帝国商厦国际贸易中心遗址',
     color: 'blueDark',
     label: ['地标'],
@@ -906,7 +906,7 @@ export const points = [
     buildingType: 'landmark',
   },
   {
-    position: [12045, 5820],
+    position: [11536, 5838],
     title: '琢园',
     color: 'blueDark',
     label: ['地标'],
